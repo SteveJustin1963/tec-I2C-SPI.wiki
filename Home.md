@@ -1,6 +1,4 @@
-
- When can we prefer SPI over I2C?
-As a very simplified rule of thumb, you might say that SPI is a better choice for the small number of peripherals that need to transfer a large amount of data (fast , 4 wire). I2C is the best option if you need to control many peripherals, especially if you are transferring a small amount of data to each one ( slower with 2 wire).
+As a general rule of thumb, SPI is better suited for situations where high data transfer rates are required and a small number of devices need to be connected. This is because SPI uses a full-duplex communication system and allows for faster data transfer rates than I2C. On the other hand, I2C is better suited for situations where a large number of devices need to be connected and the data transfer rate can be slower. This is because I2C uses a multi-master bus and allows for more devices to be connected to the same bus, making it more suitable for small data transfer between multiple devices.
  
  
  
