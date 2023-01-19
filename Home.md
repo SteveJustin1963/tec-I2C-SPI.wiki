@@ -1,3 +1,7 @@
+
+I2C (Inter-Integrated Circuit) is a type of serial bus protocol used to connect multiple integrated circuits (ICs) together. It is used to transfer data between ICs on a single circuit board, or between multiple circuit boards. I2C is a two-wire system that consists of a serial data line (SDA) and a serial clock line (SCL). The data line is used to send data between the two ICs, while the clock line is used to synchronize the data. Data is transferred between the ICs in packets, which are sets of bits that contain both address and data information. The two ICs communicate with each other using a master-slave protocol, in which the master IC initiates all communication and the slave IC responds to the requests from the master.
+
+
 As a general rule of thumb, SPI is better suited for situations where high data transfer rates are required and a small number of devices need to be connected. This is because SPI uses a full-duplex communication system and allows for faster data transfer rates than I2C. On the other hand, I2C is better suited for situations where a large number of devices need to be connected and the data transfer rate can be slower. This is because I2C uses a multi-master bus and allows for more devices to be connected to the same bus, making it more suitable for small data transfer between multiple devices.
  
  
