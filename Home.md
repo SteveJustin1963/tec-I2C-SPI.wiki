@@ -406,7 +406,9 @@ function readI2C(deviceAddress):
 
 ## few things that can be improved:
 
-1. An acknowledgment (ACK) or not acknowledgment (NACK) is missing after sending or reading a byte. I2C protocol specifies that the receiver needs to acknowledge the sender after every byte, so this is crucial. We'll need to add functions for sending and checking for an ACK.
+1. An acknowledgment (ACK) or not acknowledgment (NACK) is missing after sending or reading a byte. 
+I2C protocol specifies that the receiver needs to acknowledge the sender after every byte, so this is crucial. 
+We'll need to add functions for sending and checking for an ACK.
 
 2. To adhere to the I2C protocol, the byte order should be most significant bit (MSB) first.
 
@@ -577,7 +579,8 @@ function readI2C(deviceAddress):
     return data
 ```
 
-Remember that the provided code is pseudo code, it doesn't represent any specific language and can't be run on a computer. When you write the actual code, please take note that you may need to add error checking and handling, especially for the ACK/NACK signals after data transmission. For example, you could modify the `readAck` and `sendByte` functions to return a status indicating whether the ACK was received or not. This can be used by the `writeI2C` function to retry the operation if it fails.
+Remember that the provided code is pseudo code, it doesn't represent any specific language and can't be run on a computer. 
+When you write the actual code, please take note that you may need to add error checking and handling, especially for the ACK/NACK signals after data transmission. For example, you could modify the `readAck` and `sendByte` functions to return a status indicating whether the ACK was received or not. This can be used by the `writeI2C` function to retry the operation if it fails.
 
 ## added error checking for the `readAck` function and modified the `sendByte` and `writeI2C` functions to use the return value from `readAck`. This will allow the `writeI2C` function to retry the operation if the acknowledgment was not received. The `readI2C` function has been modified similarly. The updated pseudocode is as follows:
 
