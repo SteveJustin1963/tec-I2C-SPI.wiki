@@ -465,9 +465,11 @@ function readI2C(deviceAddress):
     return data
 ```
 
-Please note that you may need to modify some functions (like `sendAck()`, `sendNack()`, and `readAck()`) to handle errors 
-if an ACK isn't received or a NACK is received when it's not expected. Also, this code assumes that the bus is always 
-free when it starts to send or receive data. You may need to add a function to ensure the bus is free before starting to communicate.
+Please note that you may need to modify some functions 
+(like `sendAck()`, `sendNack()`, and `readAck()`) to handle errors if 
+an ACK isn't received or a NACK is received when it's not expected. 
+Also, this code assumes that the bus is always free when it starts to send or receive data. 
+You may need to add a function to ensure the bus is free before starting to communicate.
 
 
 ## updated pseudo code considering the suggested improvements:
