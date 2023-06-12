@@ -311,7 +311,7 @@ In this code, I've introduced `DELAY_SHORT` and `DELAY_LONG` constants to repres
 
 Please note that the actual implementation of the delay function will depend on the programming language and platform you are using. You should replace the `delay(cycles)` function with the appropriate delay mechanism provided by your programming environment or use platform-specific timing
 
-## code can be used to communicate with an I2C device and perform read and write operations. updated version of the code that includes functions for writing and reading from an I2C device:
+code can be used to communicate with an I2C device and perform read and write operations. updated version of the code that includes functions for writing and reading from an I2C device:
 
 ``` 
 // Define GPIO pins for SDA and SCL
