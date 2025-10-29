@@ -1,3 +1,6 @@
+- https://learn.adafruit.com/scanning-i2c-addresses/i2c-basics
+
+
 
 ## I2C 
 The Inter-Integrated Circuit (I2C) is a communication protocol that enables the transfer of data between multiple integrated circuits (ICs). It uses a two-wire system, consisting of a serial data line (SDA) and a serial clock line (SCL), to transmit information between ICs on a single circuit board or between multiple circuit boards.
